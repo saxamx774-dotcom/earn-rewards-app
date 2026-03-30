@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.75rem;
+    /* Brand colors as OKLCH */
+    --background: 0.97 0.015 285;
+    --foreground: 0.15 0.02 285;
+    --card: 1 0 0;
+    --card-foreground: 0.15 0.02 285;
+    --popover: 1 0 0;
+    --popover-foreground: 0.15 0.02 285;
+    --primary: 0.42 0.26 284;
+    --primary-foreground: 0.99 0 0;
+    --secondary: 0.95 0.01 285;
+    --secondary-foreground: 0.42 0.26 284;
+    --muted: 0.95 0.01 285;
+    --muted-foreground: 0.55 0.05 285;
+    --accent: 0.7 0.22 41;
+    --accent-foreground: 0.99 0 0;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+    --border: 0.92 0.01 285;
+    --input: 0.92 0.01 285;
+    --ring: 0.42 0.26 284;
+    --chart-1: 0.42 0.26 284;
+    --chart-2: 0.7 0.22 41;
+    --chart-3: 0.72 0.2 145;
+    --chart-4: 0.646 0.222 41.116;
+    --chart-5: 0.769 0.188 70.08;
+    --sidebar: 0.97 0.015 285;
+    --sidebar-foreground: 0.15 0.02 285;
+    --sidebar-primary: 0.42 0.26 284;
+    --sidebar-primary-foreground: 0.99 0 0;
+    --sidebar-accent: 0.95 0.01 285;
+    --sidebar-accent-foreground: 0.42 0.26 284;
+    --sidebar-border: 0.92 0.01 285;
+    --sidebar-ring: 0.42 0.26 284;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  }
+}
